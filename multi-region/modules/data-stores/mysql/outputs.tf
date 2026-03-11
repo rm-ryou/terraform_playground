@@ -1,0 +1,14 @@
+output "address" {
+  value       = aws_db_instance.main.address
+  description = "Connect to the database at this endpoint"
+}
+
+output "port" {
+  value       = aws_db_instance.main.port
+  description = "The port the database is listening on"
+}
+
+output "arn" {
+  value       = aws_db_instance.main.arn
+  description = "The ARN of the DB"
+}
